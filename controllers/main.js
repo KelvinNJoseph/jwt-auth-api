@@ -25,7 +25,6 @@ const login = async (req, res) => {
 
 // Dashboard Controller (Protected)
 const dashboard = async (req, res) => {
-  console.log(req.user)
 
   const luckyNumber = Math.floor(Math.random() * 100);
   res.status(200).json({
